@@ -6,7 +6,7 @@ To make sure you're installing _only_ dotPeek, scroll down in the installer unti
 
 ![image](https://user-images.githubusercontent.com/102437721/174075377-d5a60a2d-844b-4bfc-816f-dee029c4a00e.png)
 
-# Step 3: Decompiling the game
+# Step 2: Decompiling the game
 After successfully installing dotPeek, you can now proceed with decompiling Stacklands.
 
 * In the top left, head to `File -> Open`
@@ -21,7 +21,7 @@ Most of the source code is located within `<Root Namespace>`.
 
 ![](https://cdn.discordapp.com/attachments/855186899048071178/986976748673572904/dotPeek64_DkyGhveNP5.gif)
 
-# Step 4: Exporting Stacklands' source code
+# Step 3: Exporting Stacklands' source code
 
 Right click on `Assembly-CSharp.dll` in dotPeek and click `Export to Project...`.
 
