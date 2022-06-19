@@ -4,7 +4,7 @@ This portion of the Wiki will focus on installing BerryLoader and mods.
 It is recommended to make a backup of your Stacklands directory, and only install BerryLoader and mods there.
 
 # Step 1: Install BerryLoader
-Next, we'll install the modloader. 
+Next, we'll install the modloader. You can find the latest release on the [BerryLoader releases](https://github.com/BerryLoader/BerryLoader/releases) page. Download BerryLoader.zip from there.
 
 After it finishes downloading, extract the contents within the .zip file and drag them inside your Stacklands directory like so:
 
