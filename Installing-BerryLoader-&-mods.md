@@ -6,6 +6,8 @@ It is recommended to make a backup of your Stacklands directory, and only instal
 # Step 1: Install BerryLoader
 Next, we'll install the modloader. You can find the latest release on the [BerryLoader releases](https://github.com/BerryLoader/BerryLoader/releases) page. Download BerryLoader.zip from there.
 
+![image](https://user-images.githubusercontent.com/33525058/174473760-0fdc02e7-bfc8-47ed-b2fc-4148f8c4b326.png)
+
 After it finishes downloading, extract the contents within the .zip file and drag them inside your Stacklands directory like so:
 
 ![](https://cdn.discordapp.com/attachments/855186899048071178/986975729998757948/explorer_Gwc2JNM6dn.gif)
