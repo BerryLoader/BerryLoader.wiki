@@ -22,6 +22,8 @@ You can configure the location of these in your `YourMod.csproj` file, or drag t
 
 # Step 4: Start developing
 
+Check out the [example mod](https://github.com/BerryLoader/example-mod) for some examples, or any of your favorite mods!
+
 # Step 5: Testing and distributing your mod
 
 After compiling your mod, by default the built DLL will be in `bin/Debug/netstandard2.0`. Copy the DLL, your `manifest.json`, and all other necessary folders into `mods/<YourModsID>`. EXAMPLE: 
