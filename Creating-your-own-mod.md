@@ -34,3 +34,4 @@ After compiling your mod, by default the built DLL will be in `bin/Debug/netstan
 
 - Read the source code of Stacklands, a guide for decompiling the game can be found [here](https://github.com/BerryLoader/BerryLoader/wiki/Decompiling-Stacklands)
 - Install the [Runtime Unity Editor](https://github.com/ManlyMarco/RuntimeUnityEditor) to have a better look at what's happening inside the game
+- Enable the [BepInEx console](https://docs.bepinex.dev/articles/dev_guide/plugin_tutorial/1_setup.html#installing-and-configuring-bepinex) to see log outputs in real time (skip the installation guide on the website, BepInEx is installed alongside BerryLoader)
