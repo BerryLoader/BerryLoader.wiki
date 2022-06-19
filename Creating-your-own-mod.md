@@ -26,7 +26,11 @@ Check out the [example mod](https://github.com/BerryLoader/example-mod) for some
 
 # Step 5: Testing and distributing your mod
 
-After compiling your mod, by default the built DLL will be in `bin/Debug/netstandard2.0`. Copy the DLL, your `manifest.json`, and all other necessary folders into `mods/<YourModsID>`. EXAMPLE: 
+After compiling your mod, by default the built DLL will be in `bin/Debug/netstandard2.0`. Copy the DLL, your `manifest.json`, and all other necessary folders into `mods/<YourModsID>`. Your mod's id, your mod's DLL, and the folder __all must have the same name__. EXAMPLE: 
 
 ![image](https://user-images.githubusercontent.com/33525058/174448735-091ae688-c081-43a3-b7b4-a0de12a0a121.png)
 
+## Pro tips:
+
+- Read the source code of Stacklands, a guide for decompiling the game can be found [here](https://github.com/BerryLoader/BerryLoader/wiki/Decompiling-Stacklands)
+- Install the [Runtime Unity Editor](https://github.com/ManlyMarco/RuntimeUnityEditor) to have a better look at what's happening inside the game
