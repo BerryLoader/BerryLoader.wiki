@@ -4,8 +4,8 @@ BerryLoader supports loading data from JSON files, which is what this section of
 Example: 
 ```json
 {
-	"id": "yourmod_exampleid",
-	"name": "An awesome card",
+	"id": "yourmod_examplecard",
+	"name": "Example card",
 	"description": "This card is so amazing",
 	"value": 3,
 	"type": "resources",
@@ -17,7 +17,72 @@ Example:
 ```
 - `id` is the unique ID of your card. You should prefix this with your mod's ID to avoid conflicts with other mods.
 - `type` is any value from the `CardType` enum found in the Stacklands source code
-- `icon` is one of the files found in your `Images` folder. Format must be PNG and resolution must be 1024x1024.
+- `icon` is one of the files found in your `Images` folder. Format must be PNG and resolution should be 1024x1024.
 - `audio` is one of the files found in your `Sounds` folder. Format must be MP3. Optional.
 - `cardDataScript` is one of your classes which extends `CardData`. Must be prefixed with namespace. Optional.
 - `gameCardScript` is one of your classes which extends `GameCard`. Must be prefixed with namespace. Optional.
+
+
+# Booster packs
+Example:
+```json
+{
+	"id": "yourmod_examplebooster",
+	"name": "Example Pack",
+	"minAchievementCount": 3,
+	"cost": 1,
+	"icon": "icon.png",
+	"cardBags": [
+		{
+			"type": "Chances",
+			"cards": 3,
+			"setCardBag": "",
+			"chances": [
+				{
+					"id": "yourmod_examplecard",
+					"chance": 1,
+					"hasMaxCount": false,
+					"maxCountToGive": 0,
+					"Prerequisite": ""
+				}
+			]
+		}
+	]
+}
+```
+
+NOTE: While custom booster packs are implemented in BerryLoader, they haven't been fully researched yet. Use the `Dump Boosterpacks` feature to learn more about how the vanilla packs are made.
+
+# Blueprints
+Example:
+```json
+{
+	"id": "blueprint_yourmod_stuff",
+	"name": "Idea: Stuff",
+	"group": "Resources",
+	"icon": "icon.png",
+	"stackText": "to make stuff",
+	"subprints": [
+		{
+			"requiredCards": "yourmod_examplecard, berry",
+			"cardsToRemove": "berry",
+			"resultCard": "soil",
+			"extraResultCards": "",
+			"time": 10,
+			"status": "Making stuff"
+		}
+	]
+}
+```
+
+- `id` is the unique ID of your blueprint. You should prefix this with your mod's ID to avoid conflicts with other mods.
+- `group` is any value from the `BlueprintGroup` enum found in the Stacklands source code
+- `icon` is one of the files found in your `Images` folder. Format must be PNG and resolution should be 1024x1024.
+- `stackText` hasn't been fully researched yet
+- `subprints` is an array of subprints
+  - `requiredCards` is a list of card IDs which are required for the subprint, seperated by a comma
+  - `cardsToRemove` is a list of card IDs which will be removed when the action is complete, seperated by a comma
+  - `resultCard` is a card ID which will be spawned when the blueprint is complete
+  - `extraResultCards` is a list of card IDs which will be spawned when the action is complete, seperated by a comma
+  - `time` is a float which determines how long it will take for the blueprint to finish
+  - `status` is the string that will appear in the bottom left info box when you hover on the subprint in progress
