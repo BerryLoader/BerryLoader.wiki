@@ -8,7 +8,7 @@ You can either create your own repository by clicking the `Use this template` bu
 
 There are 2 files you need to set up before compiling your mod: 
 * `manifest.json`, which tells BerryLoader about your mod
-* `YourMod.csproj`, which tells the compiler about your mod 
+* `YourMod.csproj`, which tells the compiler about your mod
 
 Change all instances of "YourMod" to your mod's ID.
 
