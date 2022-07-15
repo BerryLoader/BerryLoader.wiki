@@ -30,7 +30,7 @@ After compiling your mod, by default the built DLL will be in `bin/Debug/netstan
 
 ![image](https://user-images.githubusercontent.com/33525058/174448735-091ae688-c081-43a3-b7b4-a0de12a0a121.png)
 
-## Pro tips:
+# Pro tips
 
 - Read the source code of Stacklands, a guide for decompiling the game can be found [here](https://github.com/BerryLoader/BerryLoader/wiki/Decompiling-Stacklands)
 - Install the [Runtime Unity Editor](https://github.com/ManlyMarco/RuntimeUnityEditor) to have a better look at what's happening inside the game
