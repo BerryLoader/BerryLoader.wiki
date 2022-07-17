@@ -9,7 +9,7 @@ You can either create your own repository by clicking the `Use this template` bu
 There are 3 files you need to set up before compiling your mod: 
 * `manifest.json`, which tells BerryLoader about your mod
 * `YourMod.csproj`, which tells the compiler about your mod
-* `YourMod.csproj.user`, which tells the compiler where to look for game libraries
+* `YourMod.csproj.user`, which tells the compiler where to look for game libraries (**IMPORTANT:** Add this file to your `.gitignore` after renaming and editing it)
 
 Change all instances of "YourMod" to your mod's ID.
 
