@@ -19,7 +19,7 @@ Check out the [example mod](https://github.com/BerryLoader/example-mod) for some
 
 # Step 4: Test and distribute your mod
 
-You can use our [build script](https://github.com/BerryLoader/scripts/blob/main/build.py) to easily compile your mod, copy over the necessary files, and launch the game. For more information, check out the [BerryLoader/scripts](https://github.com/BerryLoader/scripts) repository
+You can use our [build script](https://github.com/BerryLoader/scripts/blob/main/build.py) to easily compile your mod, copy over the necessary files, and launch the game. For more information, check out the [BerryLoader/scripts](https://github.com/BerryLoader/scripts) repository.
 
 # Pro tips
 
