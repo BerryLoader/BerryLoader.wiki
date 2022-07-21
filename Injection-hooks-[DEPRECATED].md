@@ -1,3 +1,5 @@
+# AS OF BERRYLOADER 0.2, THESE INJECTION HOOKS HAVE BEEN DEPRECATED, USE HARMONY PATCHES INSTEAD
+
 If your mod implements classes which extend `BerryLoaderMod`, they get access to a few methods which are called at different points during the custom data injection process: 
 * `Init`
 * `PostInjection`
