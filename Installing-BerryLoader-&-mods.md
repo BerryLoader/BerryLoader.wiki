@@ -3,24 +3,36 @@ This portion of the Wiki will focus on installing BerryLoader and mods.
 # RECOMMENDED: Backup Stacklands
 It is recommended to make a backup of your Stacklands directory, and only install BerryLoader and mods there.
 
-# Step 1: Install BerryLoader
-Next, we'll install the modloader. You can find the latest release on the [BerryLoader releases](https://github.com/BerryLoader/BerryLoader/releases) page. Download BerryLoader.zip from there.
+# DISCLAIMER:
+Stacklands isn't supported in the Thunderstore Mod Manager yet. The current estimate is early august. Since this process is handled by Thunderstore developers, there is sadly nothing we can do to speed up the process.
 
-![image](https://user-images.githubusercontent.com/33525058/174473760-0fdc02e7-bfc8-47ed-b2fc-4148f8c4b326.png)
+# Step 1: Install BepInEx
+Install the [pre-configured BepInEx pack](https://stacklands.thunderstore.io/package/BepInEx/BepInExPack_Stacklands) from Thunderstore. The final Stacklands folder should look like this:
 
-After it finishes downloading, extract the contents within the .zip file and drag them inside your Stacklands directory like so:
+![image](https://user-images.githubusercontent.com/33525058/180483489-8e2d537e-34b5-4283-88a5-51f487e77da9.png)
 
-![](https://cdn.discordapp.com/attachments/855186899048071178/986975729998757948/explorer_Gwc2JNM6dn.gif)
+# Step 2: Install BerryLoader
 
-# Step 2: Installing a Mod
-After installing BerryLoader, you can proceed with the installation of mods.
+You can find [BerryLoader on Thunderstore](https://stacklands.thunderstore.io/package/BerryLoader/BerryLoader), or download it from [GitHub Releases](https://github.com/BerryLoader/BerryLoader/releases). Extract it into `BepInEx/plugins/BerryLoader`. The final folder should look like this:
 
-When you have downloaded a mod, you can extract the contents of the .zip file in the empty `mods` folder within your Stacklands directory.
+```
+plugins/
+  BerryLoader/
+    BerryLoader.dll
+    discord_game_sdk.dll
+    icon.png
+    manifest.json
+    README.md
+```
+
+# Step 3: Install mods
+
+You can install any other mod from [Thunderstore](https://stacklands.thunderstore.io/) by extracting it into `BepInEx/plugins/<mod name>`.
 
 ## Wrapping Up
 That should be it! You can now run Stacklands.
 
-After launching the game, the Main Menu should have a few changes:
+After launching the game, the main menu should have a few changes:
 
 * The title now includes BerryLoader
 
@@ -29,7 +41,3 @@ After launching the game, the Main Menu should have a few changes:
 * A Mod Options menu, which contains settings for BerryLoader and installed mods (soon!).
 
 ![image](https://user-images.githubusercontent.com/102437721/174092693-e3417f02-b408-42e7-ade5-5e0773fa4260.png)
-
-* Discord Rich Presence integration
-
-![image](https://user-images.githubusercontent.com/102437721/174093144-8877f9b4-4c9b-4ffe-a5bb-6f7c3a5df608.png)
