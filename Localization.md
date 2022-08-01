@@ -49,8 +49,8 @@ SokLoc.Translate("yourmod_params_test", LocParam.Create("param1", "apple"), LocP
 The localization system provides an easy way for handling cases where a string should be translated differently based on a variable number. You can seperate the singular and plural forms by prefixing them with `<one>` and `<other>`. Example: `<one>give me one more coin<other>give me [count] more coins`.
 
 ```cs
-SokLoc.Translate("yourmod_plural_test", SokLoc.Plural("count", 1)); // "give me one more coin"
-SokLoc.Translate("yourmod_plural_test", SokLoc.Plural("count", 3)); // "give me 3 more coins"
+SokLoc.Translate("yourmod_plural_test", LocParam.Plural("count", 1)); // "give me one more coin"
+SokLoc.Translate("yourmod_plural_test", LocParam.Plural("count", 3)); // "give me 3 more coins"
 ```
 
 # Exporting your document in TSV format
