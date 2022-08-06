@@ -34,6 +34,6 @@ Now you can download any other mods from the `Online` tab:
 
 Launch the game with the `Start modded` button. If everything went right, the BepInEx console should appear alongside the game:
 
-![image](https://user-images.githubusercontent.com/33525058/183256662-f7c66cc7-cddf-438d-ab70-c3641b0d10f0.png)
+![image](https://user-images.githubusercontent.com/33525058/183256707-2ce663f5-a791-4061-bf9a-3ae341ad85a2.png)
 
 If you have any questions or feedback, join us in the developer-supported [Stacklands Modding Discord server](https://discord.gg/j3FjwZVyWh) or the [official Sokpop Discord server](https://discord.gg/sokpop)!
