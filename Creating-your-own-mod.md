@@ -8,7 +8,12 @@ You can either create your own repository by clicking the `Use this template` bu
 
 There are 2 files you need to set up before compiling your mod: 
 * `YourMod.csproj`, which tells the compiler about your mod
+
+![image](https://user-images.githubusercontent.com/33525058/183460956-853fa94d-2eb5-42c0-bc1b-938dbddab8e2.png)
+
 * `YourMod.csproj.user`, which tells the compiler where to look for game libraries (**IMPORTANT:** Add this file to your `.gitignore` after renaming and editing it)
+
+![image](https://user-images.githubusercontent.com/33525058/183461027-6ab8c0bc-6c40-42f7-b21d-daf841c0cc49.png)
 
 Change all instances of "YourMod" to your mod's ID.
 
