@@ -1,6 +1,6 @@
 This section of the wiki will guide you through creating your first custom card with BerryLoader. This guide assumes that you already set up the [mod template](https://github.com/BerryLoader/BerryLoader/wiki/Creating-your-own-mod).
 
-# Step 1: Create the JSON
+# Step 1: Create the JSON file
 
 BerryLoader loads custom cards from JSON files. These files must be next to your mod's DLL in a folder named `Cards`:
 
