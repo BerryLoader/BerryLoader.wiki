@@ -1,35 +1,24 @@
 This portion of the Wiki will focus on decompiling Stacklands.
 
-# Step 1: Download [JetBrains dotPeek](https://www.jetbrains.com/decompiler/).
+# DISCLAIMER: Please do not share dumped assets publicly
 
-To make sure you're installing _only_ dotPeek, scroll down in the installer until you see `dotPeek (version)` and make sure the `Install` option is the only one selected.
+# Step 1: Download ILSpy
 
-![image](https://user-images.githubusercontent.com/102437721/174075377-d5a60a2d-844b-4bfc-816f-dee029c4a00e.png)
+If you are on windows, download [ILSpy](https://github.com/icsharpcode/ILSpy/releases/latest), on Mac/Linux download [AvaloniaILSpy](https://github.com/icsharpcode/AvaloniaILSpy/releases/latest).
 
-# Step 2: Decompiling the game
-After successfully installing dotPeek, you can now proceed with decompiling Stacklands.
+# Step 2: Decompile the code
 
-* In the top left, head to `File -> Open`
-* Locate the directory where you have Stacklands installed
-* Go to `Stacklands_Data/Managed`
-* Find and open the file `GameScripts.dll`
+After opening ILSpy, click `File > Open`, find where you installed Stacklands, and open `Stacklands_Data/Managed/GameScripts.dll`. Most of the code is found in this DLL, if you are interested in more code, check the [File guide](https://github.com/BerryLoader/BerryLoader/wiki/Decompiling-Stacklands#file-guide) section below.
 
-**(NOTE: You can also open File Explorer to the side and drag and drop the .dll file within dotPeek.)**
+After opening the DLL, it will appear in the panel on the right. Click `GameScripts` and `-` to view the list of classes. You can then click on any of them to view their source code.
 
-To view the contents within `GameScripts.dll`, just click on the arrow next to it in the decompiler.
-Most of the source code is located within `<Root Namespace>`.
+![image](https://user-images.githubusercontent.com/33525058/183427961-41be00df-8c18-4bf4-ae3c-58ac0d3697dd.png)
 
-![](https://cdn.discordapp.com/attachments/855186899048071178/986976748673572904/dotPeek64_DkyGhveNP5.gif)
+# Step 3: Exporting the code
 
-# Step 3: Exporting Stacklands' source code
+Right click `GameScripts` and select `Save code`, then create a folder where the code will be exported.
 
-Right click on `GameScripts.dll` in dotPeek and click `Export to Project...`.
-
-![image](https://user-images.githubusercontent.com/102437721/174081055-ea39ae13-f464-47a4-bfb7-99baf616ab13.png)
-
-A new window will open, providing you with options to choose where to export the project.
-
-![image](https://user-images.githubusercontent.com/102437721/174081099-1a35e1af-636c-4ba1-9bd8-7d73be4e421f.png)
+![image](https://user-images.githubusercontent.com/33525058/183428373-833d94a0-648b-4138-aec7-4a46bfee5e30.png)
 
 # File guide
 While most of the code you need for modding is in `GameScripts.dll`, some relevant code is stored in other files:
