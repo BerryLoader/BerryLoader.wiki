@@ -1,4 +1,4 @@
-This section of the wiki will cover 
+This section of the wiki will guide you through creating your first custom card with BerryLoader. This guide assumes that you already set up the [mod template](https://github.com/BerryLoader/BerryLoader/wiki/Creating-your-own-mod).
 
 # Step 1: Create the JSON
 
