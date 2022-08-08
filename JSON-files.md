@@ -11,7 +11,7 @@ Example:
 	"type": "resources",
 	"icon": "icon.png",
 	"audio": "bruh.mp3",
-	"cardDataScript": "YourModNS.ExampleCardData"
+	"script": "YourModNS.ExampleCardData"
 }
 ```
 - `id` is the unique ID of your card. You should prefix this with your mod's ID to avoid conflicts with other mods.
