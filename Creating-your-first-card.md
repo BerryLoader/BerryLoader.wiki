@@ -54,7 +54,7 @@ namespace YourModNS
 }
 ```
 
-If you recompile your mod and launch the game, you will now see your new card appear in the debug menu (K+O+F1, or F1 if you are using [DebugCheats](https://stacklands.thunderstore.io/package/benediktwerner/DebugCheats/)):
+If you recompile your mod and launch the game, you will now see your new card appear in the debug menu (<kbd>K+O+F1</kbd>, or <kbd>F1</kbd> if you are using [DebugCheats](https://stacklands.thunderstore.io/package/benediktwerner/DebugCheats/)):
 
 ![image](https://user-images.githubusercontent.com/33525058/183450492-2186e8cb-1177-4111-8125-1b92fd0bd176.png)
 
