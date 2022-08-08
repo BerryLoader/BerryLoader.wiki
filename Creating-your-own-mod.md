@@ -14,7 +14,7 @@ Change all instances of "YourMod" to your mod's ID.
 
 # Step 3: Start developing
 
-Check out the [example mod](https://github.com/BerryLoader/example-mod) for some examples, or any of your favorite mods!
+Check out the [guide for creating your first card](https://github.com/BerryLoader/BerryLoader/wiki/Creating-your-first-card), or any of your favorite mods!
 
 # Step 4: Test and distribute your mod
 
@@ -26,3 +26,4 @@ You are encouraged to distribute your mod on [Thunderstore](https://stacklands.t
 
 - Read the source code of Stacklands, a guide for decompiling the game can be found [here](https://github.com/BerryLoader/BerryLoader/wiki/Decompiling-Stacklands)
 - Install [UnityExplorer](https://github.com/sinai-dev/UnityExplorer) to have a better look at what's happening inside the game
+- Install [DebugCheats](https://stacklands.thunderstore.io/package/benediktwerner/DebugCheats/) to access a bunch of cheats which make testing your mod way easier
