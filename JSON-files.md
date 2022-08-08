@@ -5,8 +5,10 @@ Example:
 ```json
 {
 	"id": "yourmod_examplecard",
-	"name": "Example card",
-	"description": "This card is so amazing",
+	"nameOverride": "Example card",
+	"descriptionOverride": "Example description",
+	"nameTerm": "yourmod_examplecard_name",
+	"descriptionTerm": "yourmod_examplecard_description",
 	"value": 3,
 	"type": "resources",
 	"icon": "icon.png",
@@ -15,6 +17,8 @@ Example:
 }
 ```
 - `id` is the unique ID of your card. You should prefix this with your mod's ID to avoid conflicts with other mods.
+- `nameOverride` and `descriptionOverride` set the card's name and description with BerryLoader's ModOverride system (docs soon). While this is a quick way to make a card, you should use the [Localization system](https://github.com/BerryLoader/BerryLoader/wiki/Localization) and configure the terms with `nameTerm` and `descriptionTerm`
+- `value` is the value of the card
 - `type` is any value from the `CardType` enum found in the Stacklands source code
 - `icon` is one of the files found in your `Images` folder. Format must be PNG and resolution should be 1024x1024.
 - `audio` is one of the files found in your `Sounds` folder. Format must be MP3. Optional.
