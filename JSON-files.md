@@ -17,7 +17,7 @@ Example:
 }
 ```
 - `id` is the unique ID of your card. You should prefix this with your mod's ID to avoid conflicts with other mods.
-- `nameOverride` and `descriptionOverride` set the card's name and description with BerryLoader's ModOverride system (docs soon). While this is a quick way to make a card, you should use the [Localization system](https://github.com/BerryLoader/BerryLoader/wiki/Localization) and configure the terms with `nameTerm` and `descriptionTerm`
+- `nameOverride` and `descriptionOverride` set the card's name and description with BerryLoader's [ModOverride system](https://github.com/BerryLoader/BerryLoader/wiki/ModOverrides). While this is a quick way to make a card, you should use the [Localization system](https://github.com/BerryLoader/BerryLoader/wiki/Localization) and configure the terms with `nameTerm` and `descriptionTerm`
 - `value` is the value of the card
 - `type` is any value from the `CardType` enum found in the Stacklands source code
 - `icon` is one of the files found in your `Images` folder. Format must be PNG and resolution should be 1024x1024.
@@ -60,7 +60,8 @@ Example:
 ```json
 {
 	"id": "blueprint_yourmod_stuff",
-	"name": "Idea: Stuff",
+	"nameOverride": "Idea: Stuff",
+	"nameTerm": "blueprint_yourmod_stuff_name",
 	"group": "Resources",
 	"icon": "icon.png",
 	"stackText": "to make stuff",
@@ -78,6 +79,7 @@ Example:
 ```
 
 - `id` is the unique ID of your blueprint. You should prefix this with your mod's ID to avoid conflicts with other mods.
+- `nameOverride` sets the card's name with BerryLoader's [ModOverride system](https://github.com/BerryLoader/BerryLoader/wiki/ModOverrides). While this is a quick way to make a card, you should use the [Localization system](https://github.com/BerryLoader/BerryLoader/wiki/Localization) and configure the term with `nameTerm`
 - `group` is any value from the `BlueprintGroup` enum found in the Stacklands source code
 - `icon` is one of the files found in your `Images` folder. Format must be PNG and resolution should be 1024x1024.
 - `stackText` hasn't been fully researched yet
