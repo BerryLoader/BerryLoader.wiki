@@ -32,7 +32,7 @@ For more info, check the [JSON files guide](https://github.com/BerryLoader/Berry
 
 # Step 2: Scripting
 
-Create a new class which extends `CardData`:
+Create a new C# file that will hold your class(es). For this guide, create `Source/Coal.cs`. Create a new class in this file which extends `CardData`:
 
 ```cs
 namespace YourModNS
