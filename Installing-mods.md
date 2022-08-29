@@ -2,7 +2,9 @@ This portion of the Wiki serves as a tutorial for installing mods for Stacklands
 
 # Step 1: Installing Thunderstore Mod Manager
 
-Install the [Thunderstore Mod Manager](https://www.overwolf.com/app/Thunderstore-Thunderstore_Mod_Manager). (Note: Stacklands support hasn't been released for r2modman yet)
+Install the [Thunderstore Mod Manager](https://www.overwolf.com/app/Thunderstore-Thunderstore_Mod_Manager).
+
+> NOTE: TMM is distributed on the Overwolf platform. [r2modman](https://stacklands.thunderstore.io/package/ebkr/r2modman/) is an alternative that is essentially the same software. In the rest of this document, TMM and r2modman are interchangable.
 
 # Step 2: Setting up the mod manager
 
