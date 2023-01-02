@@ -64,7 +64,10 @@ Example:
 	"nameTerm": "blueprint_yourmod_stuff_name",
 	"group": "Resources",
 	"icon": "icon.png",
-	"stackText": "to make stuff",
+	"hideFromIdeasTab": false,
+	"hideFromCardopedia": false,
+	"isInvention": false,
+	"needsExactMatch": true,
 	"subprints": [
 		{
 			"requiredCards": "yourmod_examplecard, berry",
@@ -82,7 +85,10 @@ Example:
 - `nameOverride` sets the card's name with BerryLoader's [ModOverride system](https://github.com/BerryLoader/BerryLoader/wiki/ModOverrides). While this is a quick way to make a card, you should use the [Localization system](https://github.com/BerryLoader/BerryLoader/wiki/Localization) and configure the term with `nameTerm`
 - `group` is any value from the `BlueprintGroup` enum found in the Stacklands source code
 - `icon` is one of the files found in your `Images` folder. Format must be PNG and resolution should be 1024x1024.
-- `stackText` hasn't been fully researched yet
+- `hideFromIdeasTab` is a boolean that will hide your idea from the ideas tab if set to `true` (`false` by default)
+- `hideFromCardopedia` is a boolean that will hide your idea from the cardopedia tab if set to `true` (`false` by default)
+- `isInvention` is a boolean that will make the card uncraftable until the blueprint is discovered if set to `true` (`false` by default)
+- `needsExactMatch` is a boolean that will require a stack of cards to match the blueprint exactly if set to `true` (`true` by default)
 - `subprints` is an array of subprints
   - `requiredCards` is a list of card IDs which are required for the subprint, seperated by a comma
   - `cardsToRemove` is a list of card IDs which will be removed when the action is complete, seperated by a comma
