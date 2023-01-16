@@ -30,7 +30,8 @@ Example:
 ```json
 {
 	"id": "yourmod_examplebooster",
-	"name": "Example Pack",
+	"nameOverride": "Example Pack",
+	"nameTerm": "yourmod_examplepack"
 	"minAchievementCount": 3,
 	"cost": 1,
 	"icon": "icon.png",
